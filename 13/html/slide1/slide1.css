@@ -34,9 +34,9 @@
 
 .s3 {
 	position: absolute;
-  left: 485px;
+  left: 458px;
   top: 519px;
-  width: 214px;
+  width: 213px;
   height: 127px;
 	animation: fadeInRight 1s;
 	animation-delay: 0.5s;
@@ -46,9 +46,9 @@
 
 .s4 {
 	position: absolute;
-  left: 458px;
+  left: 695px;
   top: 519px;
-  width: 544px;
+  width: 307px;
   height: 127px;
 	animation: fadeInRight 1s;
 	animation-delay: 0.8s;

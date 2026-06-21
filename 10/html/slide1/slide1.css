@@ -69,6 +69,19 @@
 	z-index: 5;
 }
 
+.s6 {
+	position: absolute;
+  left: 768px;
+  top: 435px;
+  width: 184px;
+  height: 178px;
+	animation: flash 1s infinite;
+	animation-delay: 0s;
+	animation-fill-mode: both;
+	display: none;
+	z-index: 20;
+}
+
 @keyframes flashLongOff {
   0% {
     opacity: 0;
