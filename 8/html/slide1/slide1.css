@@ -22,13 +22,38 @@
 
 .s2 {
 	position: absolute;
-  left: 621px;
-  top: 76px;
-  width: 155px;
-  height: 24px;
-	animation: flash 2s 1;
+  left: 334px;
+  top: 434px;
+  width: 366px;
+  height: 25px;
+	animation: fadeInRight 1s;
 	animation-delay: 0.2s;
 	animation-fill-mode: both;
+	z-index: 2;
+}
+
+.s3 {
+	position: absolute;
+  left: 738px;
+  top: 433px;
+  width: 268px;
+  height: 25px;
+	animation: fadeInRight 1s;
+	animation-delay: 0.5s;
+	animation-fill-mode: both;
+	z-index: 5;
+}
+
+.s4 {
+	position: absolute;
+  left: 548px;
+  top: 507px;
+  width: 244px;
+  height: 109px;
+	animation: zoomIn 1s;
+	animation-delay: 1s;
+	animation-fill-mode: both;
+	transform-origin: top;
 	z-index: 10;
 }
 
@@ -68,37 +93,37 @@
 
 .hit_pop1 {
 	position: absolute;
-  left: 1047px;
-  top: 666px;
-  width: 133px;
-  height: 109px;
+  left: 1050px;
+  top: 661px;
+  width: 130px;
+  height: 114px;
 	z-index: 10;
 }
 
 .hit_pop2 {
 	position: absolute;
-  left: 910px;
-  top: 666px;
-  width: 133px;
-  height: 109px;
+  left: 909px;
+  top: 661px;
+  width: 142px;
+  height: 114px;
 	z-index: 10;
 }
 
 .hit_pop3 {
 	position: absolute;
-  left: 755px;
-  top: 666px;
-  width: 151px;
-  height: 109px;
+  left: 837px;
+  top: 661px;
+  width: 73px;
+  height: 114px;
 	z-index: 10;
 }
 
 .hit_pop4 {
 	position: absolute;
-  left: 513px;
-  top: 503px;
-  width: 140px;
-  height: 186px;
+  left: 682px;
+  top: 661px;
+  width: 156px;
+  height: 114px;
 	z-index: 10;
 }
 

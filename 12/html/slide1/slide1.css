@@ -22,76 +22,41 @@
 
 .s2 {
 	position: absolute;
-  left: 258px;
-  top: 423px;
-  width: 672px;
-  height: 99px;
-	animation: revealHorizontalRight 1s;
-	animation-delay: 0.7s;
+  left: 295px;
+  top: 473px;
+  width: 595px;
+  height: 176px;
+	animation: fadeInRight 1s;
+	animation-delay: 0.2s;
 	animation-fill-mode: both;
-	clip: rect(0px,0px,100px,0px);
+	transform-origin: left;
 	z-index: 10;
 }
 
 .s3 {
 	position: absolute;
-  left: 325px;
-  top: 561px;
-  width: 462px;
-  height: 46px;
-	animation: fadeInRight 1s;
-	animation-delay: 1.2s;
+  left: 555px;
+  top: 601px;
+  width: 163px;
+  height: 53px;
+	animation: zoomIn 1s;
+	animation-delay: 0.5s;
 	animation-fill-mode: both;
+	transform-origin: left;
 	z-index: 5;
 }
 
 .s4 {
 	position: absolute;
-  left: 326px;
-  top: 623px;
-  width: 451px;
-  height: 39px;
-	animation: fadeInRight 1s;
-	animation-delay: 1.5s;
+  left: 783px;
+  top: 603px;
+  width: 113px;
+  height: 18px;
+	animation: zoomIn 1s;
+	animation-delay: 0.7s;
 	animation-fill-mode: both;
+	transform-origin: left;
 	z-index: 5;
-}
-
-.s5 {
-	position: absolute;
-  left: 1009px;
-  top: 57px;
-  width: 142px;
-  height: 142px;
-	animation: stampIn 0.3s;
-	animation-delay: 0.2s;
-	animation-fill-mode: both;
-	z-index: 2;
-}
-
-@keyframes revealHorizontalRight {
-  0% {
-    clip: rect(0px,0px,100px,0px);
-	opacity: 1;
-  }
-  
-  100% {
-    clip: rect(0px,700px,100px,0px);
-	opacity: 1;
-  }
-}
-
-
-@keyframes stampIn {
-	0%	{
-		transform-origin: 50% 50%;
-		transform: scale(3);
-		opacity: 0;
-	}
-	100%	{
-		transform: scale(1);
-		opacity: 1;
-	}
 }
 
 @keyframes flashLongOff {

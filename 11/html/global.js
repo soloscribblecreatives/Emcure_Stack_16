@@ -251,7 +251,7 @@ currentSlide();
 var selectedContentPath='';
 switch(pg_id){
 	case 1:
-	content = '<link rel="stylesheet" type="text/css" href="slide1/slide1.css" media="screen"/><div class="s1"><img src="slide1/s1.png" width="1180" height="775" alt=""/></div><div class="s2"><img src="slide1/s2.png"/></div><div class="hit_1"><img src="slide1/pop1.png" width="1180" height="775" alt=""/></div><div class="hit_pop1" onclick="hit_pop1()"></div><div class="hit_2"><img src="slide1/pop2.png" width="1180" height="775" alt=""/></div><div class="hit_pop2" onclick="hit_pop2()"></div><div class="hit_3"><img src="slide1/pop3.png" width="1180" height="775" alt=""/></div><div class="hit_pop3" onclick="hit_pop3()"></div><div class="hit_close1" onclick="hit_close1()"></div>';
+	content = '<link rel="stylesheet" type="text/css" href="slide1/slide1.css" media="screen"/><div class="s1"><img src="slide1/s1.png" width="1180" height="775" alt=""/></div><div class="s2"><img src="slide1/s2.png"/></div><div class="s3"><img src="slide1/s3.png"/></div><div class="s4"><img src="slide1/s4.png"/></div><div class="s5"><img src="slide1/s5.png"/></div><div class="s6"><img src="slide1/s6.png"/></div><div class="hit_1"><img src="slide1/pop1.png" width="1180" height="775" alt=""/></div><div class="hit_pop1" onclick="hit_pop1()"></div><div class="hit_2"><img src="slide1/pop2.png" width="1180" height="775" alt=""/></div><div class="hit_pop2" onclick="hit_pop2()"></div><div class="hit_3"><img src="slide1/pop3.png" width="1180" height="775" alt=""/></div><div class="hit_pop3" onclick="hit_pop3()"></div><div class="hit_4"><img src="slide1/pop4.png" width="1180" height="775" alt=""/></div><div class="hit_pop4" onclick="hit_pop4()"></div><div class="hit_5"><img src="slide1/pop5.png" width="1180" height="775" alt=""/></div><div class="hit_pop5" onclick="hit_pop5()"></div><div class="hit_6"><img src="slide1/pop6.png" width="1180" height="775" alt=""/></div><div class="hit_pop6" onclick="hit_pop6()"></div><div class="hit_close1" onclick="hit_close1()"></div><div class="hit_close2" onclick="hit_close2()"></div>';
 	break;
 }
 
@@ -420,53 +420,69 @@ function hit_pop2() {
 }
 
 function hit_pop3() {
+	$('.s6').css("display","block");
 	$('.hit_3').css("display","block");
 	$('.hit_close1').css("display","block");
 	$('.hit_pop3').css("display","none");
+	$('.hit_pop4').css("display","block");
+	$('.hit_pop5').css("display","block");
+	$('.hit_pop6').css("display","block");
 }
 
 function hit_pop4() {
+	$('.s6').css("display","none");
+	$('.hit_3').css("display","none");
 	$('.hit_4').css("display","block");
-	$('.hit_close1').css("display","block");
+	$('.hit_close1').css("display","none");
+	$('.hit_close2').css("display","block");
 	$('.hit_pop4').css("display","none");
 }
 
 function hit_pop5() {
+	$('.s6').css("display","none");
+	$('.hit_3').css("display","none");
 	$('.hit_5').css("display","block");
-	$('.hit_close1').css("display","block");
+	$('.hit_close1').css("display","none");
+	$('.hit_close2').css("display","block");
 	$('.hit_pop5').css("display","none");
 }
 
 function hit_pop6() {
+	$('.s6').css("display","none");
+	$('.hit_3').css("display","none");
 	$('.hit_6').css("display","block");
-	$('.hit_close1').css("display","block");
+	$('.hit_close1').css("display","none");
+	$('.hit_close2').css("display","block");
 	$('.hit_pop6').css("display","none");
 }
 
-function hit_pop7() {
-	$('.hit_7').css("display","block");
-	$('.hit_close1').css("display","block");
-	$('.hit_pop7').css("display","none");
-}
-
 function hit_close1() {
+	$('.s6').css("display","none");
 	$('.hit_1').css("display","none");
 	$('.hit_2').css("display","none");
 	$('.hit_3').css("display","none");
 	$('.hit_4').css("display","none");
 	$('.hit_5').css("display","none");
 	$('.hit_6').css("display","none");
-	$('.hit_7').css("display","none");
 	$('.hit_pop1').css("display","block");
 	$('.hit_pop2').css("display","block");
 	$('.hit_pop3').css("display","block");
+	$('.hit_pop4').css("display","none");
+	$('.hit_pop5').css("display","none");
+	$('.hit_pop6').css("display","none");
+	$('.hit_close1').css("display","none");
+	$('.hit_close2').css("display","none");
+}
+
+function hit_close2() {
+	$('.s6').css("display","block");
+	$('.hit_3').css("display","block");
+	$('.hit_4').css("display","none");
+	$('.hit_5').css("display","none");
+	$('.hit_6').css("display","none");
 	$('.hit_pop4').css("display","block");
 	$('.hit_pop5').css("display","block");
 	$('.hit_pop6').css("display","block");
-	$('.hit_pop7').css("display","block");
-	$('.hit_close1').css("display","none");
-}
-
-function takeCover() {
-		open_page("",1);
+	$('.hit_close1').css("display","block");
+	$('.hit_close2').css("display","none");
 }

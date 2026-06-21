@@ -22,14 +22,38 @@
 
 .s2 {
 	position: absolute;
-  left: 621px;
-  top: 76px;
-  width: 155px;
-  height: 24px;
-	animation: flash 2s 1;
+  left: 178px;
+  top: 531px;
+  width: 256px;
+  height: 102px;
+	animation: fadeInRight 1s;
 	animation-delay: 0.2s;
 	animation-fill-mode: both;
 	z-index: 10;
+}
+
+.s3 {
+	position: absolute;
+  left: 458px;
+  top: 519px;
+  width: 213px;
+  height: 127px;
+	animation: fadeInRight 1s;
+	animation-delay: 0.5s;
+	animation-fill-mode: both;
+	z-index: 5;
+}
+
+.s4 {
+	position: absolute;
+  left: 695px;
+  top: 519px;
+  width: 307px;
+  height: 127px;
+	animation: fadeInRight 1s;
+	animation-delay: 0.8s;
+	animation-fill-mode: both;
+	z-index: 5;
 }
 
 @keyframes flashLongOff {
